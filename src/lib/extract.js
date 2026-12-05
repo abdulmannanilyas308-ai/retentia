@@ -134,7 +134,8 @@ export async function extractPdf(pdfjs, data, onProgress = () => {}, isCancelled
     slides.push({ title, lines: rest, isTitleSlide: p === 1 && (onlyTitle || rest.length <= 1) });
     onProgress(p / doc.numPages);
   }
-  if (slides.length === 0) throw new Error('No text found in this file.');
+  // Pages with no text (for example slides saved as pictures) give no topics, so the screen shows the empty state.
+  if (slides.length === 0) return [];
   return topicsFromSlides(slides);
 }
 
