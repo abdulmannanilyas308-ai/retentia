@@ -8,8 +8,8 @@ CS3014 Applied Human Computer Science, Fall 2026, FAST NUCES (section 5F), Proje
 
 | Member | Roll number | Built |
 |---|---|---|
-| Abdul Mannan | 24F-0520 | EDIT THIS ROW: write what you personally built |
-| Abuzar | 24F-0515 | EDIT THIS ROW: write what you personally built |
+| Abdul Mannan | 24F-0520 | The working app (Phase 4 Section 7): screens, navigation, validation, loading/empty/error/offline states, slide extraction, deployment on Vercel; states and feedback (Section 5), Figma prototype (Section 6), requirements coverage (Section 8) |
+| Abuzar Haroon | 24F-0515 | Group details and links (Section 1), the Figma design system the app follows (Section 2: colours, type, components), A/B designs and critique (Section 3), screen-by-screen documentation of every screen (Section 4) |
 
 > The table above must say what each of you really did. Every member has to explain every screen and every line of code in the viva.
 
@@ -25,7 +25,7 @@ npm run dev      # opens at http://localhost:5173
 npm run build    # production build in /dist
 ```
 
-Live app: _paste the Vercel link here after deploying_.
+Live app: https://retentia-eight.vercel.app
 
 ## Test login
 
